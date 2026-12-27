@@ -12,7 +12,6 @@ public class AsyncService {
     private final EmailService emailService;
 
     public void asyncCall1() {
-        System.out.println("[asyncCall1] :: " + Thread.currentThread().getName());
         emailService.sendMail();
         emailService.sendMailWithCustomThreadPool();
     }
